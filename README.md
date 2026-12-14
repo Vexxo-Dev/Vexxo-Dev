@@ -9,9 +9,7 @@
 
 [![StandWithPalestine](https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/StandWithPalestine.svg)](https://www.youtube.com/watch?v=bjtDsd0g468&rco=1)
 
-#### [Documentation](https://docs.serpbear.com/) | [Changelog](https://github.com/towfiqi/serpbear/blob/main/CHANGELOG.md) | [Docker Image](https://hub.docker.com/r/towfiqi/serpbear)
-
-SerpBear is an Open Source Search Engine Position Tracking and Keyword Research App. It allows you to track your website's keyword positions in Google and get notified of their position change.<!-- [![committers.top badge](https://user-badge.committers.top/egypt/Vexxo-Dev.svg)](https://user-badge.committers.top/egypt/Vexxo-Dev)
+<!-- [![committers.top badge](https://user-badge.committers.top/egypt/Vexxo-Dev.svg)](https://user-badge.committers.top/egypt/Vexxo-Dev)
 -->
 </div>
 
